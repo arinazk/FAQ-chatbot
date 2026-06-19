@@ -1,0 +1,106 @@
+[
+  {
+    "question": "Bagaimana cara melakukan pemesanan?",
+    "answer": "Pilih produk yang diinginkan, klik tombol beli, lalu lanjutkan ke checkout dan isi alamat pengiriman hingga pembayaran selesai."
+  },
+  {
+    "question": "Bagaimana cara melakukan checkout?",
+    "answer": "Setelah memilih produk, klik checkout, isi data pengiriman, pilih metode pembayaran, lalu konfirmasi pesanan."
+  },
+  {
+    "question": "Metode pembayaran apa saja yang tersedia?",
+    "answer": "Kami menerima transfer bank, kartu debit/kredit, e-wallet seperti OVO, GoPay, Dana, serta QRIS."
+  },
+  {
+    "question": "Apakah bisa bayar di tempat (COD)?",
+    "answer": "Ya, beberapa wilayah mendukung pembayaran COD sesuai ketentuan kurir yang tersedia."
+  },
+  {
+    "question": "Berapa lama waktu pengiriman?",
+    "answer": "Pengiriman biasanya 2-5 hari kerja untuk wilayah Jawa dan 5-10 hari kerja untuk luar Jawa tergantung ekspedisi."
+  },
+  {
+    "question": "Bagaimana cara melacak pesanan?",
+    "answer": "Anda dapat melacak pesanan melalui menu 'Pesanan Saya' menggunakan nomor resi pengiriman."
+  },
+  {
+    "question": "Apakah saya bisa membatalkan pesanan?",
+    "answer": "Pesanan dapat dibatalkan sebelum status berubah menjadi 'Dikirim' melalui halaman detail pesanan."
+  },
+  {
+    "question": "Bagaimana cara mengajukan pembatalan pesanan?",
+    "answer": "Pembatalan dapat dilakukan melalui menu pesanan dengan menekan tombol batalkan sebelum proses pengiriman."
+  },
+  {
+    "question": "Apakah produk bisa dikembalikan?",
+    "answer": "Ya, produk dapat dikembalikan dalam waktu maksimal 7 hari setelah diterima sesuai syarat dan ketentuan."
+  },
+  {
+    "question": "Bagaimana cara mengajukan refund?",
+    "answer": "Refund dapat diajukan melalui menu pengembalian barang dengan menyertakan alasan dan bukti produk."
+  },
+  {
+    "question": "Berapa lama proses refund?",
+    "answer": "Proses refund biasanya memakan waktu 3-7 hari kerja setelah pengajuan disetujui."
+  },
+  {
+    "question": "Ke mana dana refund dikembalikan?",
+    "answer": "Dana refund akan dikembalikan ke metode pembayaran yang digunakan saat transaksi awal."
+  },
+  {
+    "question": "Apakah ada biaya pengiriman?",
+    "answer": "Biaya pengiriman dihitung berdasarkan berat barang dan lokasi tujuan pengiriman."
+  },
+  {
+    "question": "Apakah ada gratis ongkir?",
+    "answer": "Gratis ongkir tersedia untuk pembelian minimum Rp100.000 dengan syarat dan ketentuan berlaku."
+  },
+  {
+    "question": "Bagaimana cara mendapatkan promo atau diskon?",
+    "answer": "Promo dan diskon dapat dilihat pada halaman utama atau saat periode event tertentu."
+  },
+  {
+    "question": "Bagaimana cara menggunakan kode voucher?",
+    "answer": "Masukkan kode voucher pada saat checkout sebelum melakukan pembayaran."
+  },
+  {
+    "question": "Apakah saya bisa mengubah alamat pengiriman?",
+    "answer": "Alamat pengiriman hanya bisa diubah sebelum pesanan diproses atau dikirim."
+  },
+  {
+    "question": "Bagaimana jika saya salah memasukkan alamat?",
+    "answer": "Jika pesanan belum diproses, Anda dapat menghubungi customer service untuk perubahan alamat."
+  },
+  {
+    "question": "Bagaimana cara melihat status pesanan?",
+    "answer": "Status pesanan dapat dilihat pada menu 'Pesanan Saya' di akun pengguna."
+  },
+  {
+    "question": "Apakah saya perlu membuat akun untuk belanja?",
+    "answer": "Ya, pengguna perlu membuat akun untuk dapat melakukan pemesanan dan melacak transaksi."
+  },
+  {
+    "question": "Bagaimana cara mendaftar akun?",
+    "answer": "Klik menu daftar, masukkan email, nomor telepon, dan password untuk membuat akun baru."
+  },
+  {
+    "question": "Bagaimana cara reset password?",
+    "answer": "Klik lupa password pada halaman login, lalu ikuti instruksi yang dikirim ke email Anda."
+  },
+  {
+    "question": "Apakah produk yang dijual asli?",
+    "answer": "Semua produk yang dijual dijamin asli dan berasal dari distributor resmi."
+  },
+  {
+    "question": "Apakah ada batas minimum pembelian?",
+    "answer": "Tidak ada batas minimum pembelian, namun beberapa promo memiliki syarat minimum transaksi."
+  },
+  {
+    "question": "Bagaimana cara menghubungi customer service?",
+    "answer": "Customer service dapat dihubungi melalui live chat atau email support yang tersedia di website."
+  },
+  {
+    "question": "Kapan customer service aktif?",
+    "answer": "Customer service aktif setiap hari dari pukul 08.00 hingga 21.00."
+  }
+]

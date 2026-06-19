@@ -1,0 +1,5 @@
+flask
+line-bot-sdk
+python-dotenv
+Sastrawi
+sentence-transformers==2.7.0
