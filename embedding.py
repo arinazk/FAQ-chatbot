@@ -1,7 +1,5 @@
 import numpy as np
 
-# Pre-trained sentence embedding (CPU-friendly, multilingual, tanpa perlu
-# prefix khusus). Model HANYA dipakai (inference), TIDAK dilatih.
 MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
 _model = None
@@ -16,7 +14,6 @@ def get_model():
 
 
 def embed_texts(texts, batch_size=64):
-    """Encode daftar teks -> matriks (n, d) ter-normalisasi (cosine = dot)."""
     model = get_model()
     emb = model.encode(
         texts, batch_size=batch_size,
