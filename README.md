@@ -19,6 +19,7 @@ The system integrates multiple methods, including Aho-Corasick multi-pattern mat
 
 ## System Architecture
 
+```
 User Query  
 1. Preprocessing (tokenization, stemming, normalization)  
 2. Context Resolution  
@@ -31,9 +32,11 @@ User Query
    - Cosine similarity  
 6. Final answer selection  
 7. Response to LINE user
+```
 
 ## Project Structure
 
+```
 FAQ-chatbot/
 ├── app.py
 ├── retrieval.py
@@ -47,22 +50,33 @@ FAQ-chatbot/
 ├── index.pkl
 ├── requirements.txt
 └── .env (not included in repository)
+```
 
 ## Installation
 
+```bash
 git clone https://github.com/yourusername/sikat-chatbot.git
 cd sikat-chatbot
 pip install -r requirements.txt
+```
 
 ## How to Run
 
-1. Create .env file:
+1. Create `.env` file:
+
+```
 LINE_CHANNEL_SECRET=your_secret
 LINE_CHANNEL_ACCESS_TOKEN=your_token
+```
 
 2. Run backend:
+
+```bash
 python app.py
+```
 
 ## API Endpoint
 
+```
 POST /callback (LINE Messaging API webhook)
+```
